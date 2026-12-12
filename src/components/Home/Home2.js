@@ -61,7 +61,7 @@ function Home2() {
               </li>
               <li className="social-icons">
                 <a
-                  href="https://www.linkedin.com/in/mohnish-kodukulla-83b82a287/"
+                  href="https://linkedin.com/in/mohnish-kodukulla"
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour  home-social-icons"

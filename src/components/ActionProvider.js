@@ -118,6 +118,7 @@ Work Experience:
 - SRIP - VIT Chennai (Summer Research Intern, May 2025 - Jul 2025): Developed two AI-assisted learning platforms (HintGen and SALS) used during a student pilot with 150+ sessions. Built a multi-stage inference pipeline for code evaluation, hint generation, and automated scoring, reducing LLM requests by 35% through caching.
 
 Projects:
+- Predictive Semantic Cache Invalidation: Intelligent caching and re-indexing framework for RAG and semantic code search published on PyPI. Uses Tree-Sitter AST call graphs (Python, TypeScript, JS, Go, Java), structural drift feature extraction, and recall-calibrated ML (LightGBM, Random Forest) with LlamaIndex integration to selectively re-embed stale code entities across Git commits. GitHub: https://github.com/KMohnishM/predictive-semantic-cache-invalidation
 - AWS Cloud - Healthcare Network Monitor: Cloud-native monitoring platform with 5 containerized services on AWS EC2, Prometheus telemetry, Grafana dashboards, Alertmanager notifications. Anomaly detection model on 3000+ samples, 92% precision, under 2s alert latency.
 - Vyaapar.AI - Blockchain Investment Platform: Full-stack Web3 platform with wallet auth, NFT-based company verification, smart-contract investment tracking, real-time portfolio analytics. Built on React, Node.js/Express, Supabase, Ethers.js, Socket.io. Runner-Up at ILH Hackathon. GitHub: https://github.com/KMohnishM/BlockCh
 - Coding Platform - Competitive Programming: Browser-based code execution with Monaco Editor and Piston, RAG-based adaptive AI hints via LangChain, PostgreSQL-backed submissions, analytics dashboards. GitHub: https://github.com/KMohnishM/Coding_Platform
@@ -132,6 +133,7 @@ Technical Skills:
 
 Open Source:
 - Debezium (GSoC 2026): debezium-ai-python, debezium-examples, debezium-quarkus, debezium (Core) - AI infrastructure, CDC integrations, documentation, connector improvements, Quarkus tooling
+- Filament (galaxy-io/filament): Added GitLab, Typeform, and Zendesk connector sources plus HTTP template basename filter
 - OpenROAD (VLSI Physical Design): Merged dbSta clock signal propagation fix and odb 3D coordinate validation fix
 
 Achievements:
@@ -149,7 +151,7 @@ Education:
 Contact:
 - Email: kmohnishm@gmail.com
 - GitHub: https://github.com/KMohnishM
-- LinkedIn: https://www.linkedin.com/in/mohnish-kodukulla-83b82a287/
+- LinkedIn: https://linkedin.com/in/mohnish-kodukulla
 - Portfolio: https://kmohnishm.github.io
 - Instagram: https://www.instagram.com/mohnish_mythreya/
 

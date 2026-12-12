@@ -12,6 +12,7 @@ import healthcareAnalytics from "../../Assets/Projects/healthcare_analytics.png"
 import learnsqlAi from "../../Assets/Projects/learnsql_ai.png";
 import codingPlatform from "../../Assets/Projects/coding_platform.png";
 import redditMarketing from "../../Assets/Projects/reddit_marketing.png";
+import predictiveCache from "../../Assets/Projects/predictive_cache.png";
 
 function Projects() {
   return (
@@ -25,6 +26,18 @@ function Projects() {
           Here are the premium projects and systems I have engineered:
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={predictiveCache}
+              isBlog={false}
+              title={<><span className="purple">Predictive Semantic</span> Cache Invalidation</>}
+              description="An intelligent caching and re-indexing framework for RAG and semantic code search published on PyPI. Uses Tree-Sitter AST call graphs across Python, TypeScript, JS, Go, and Java, structural drift features, and recall-calibrated ML (LightGBM, Random Forest) with LlamaIndex integration to selectively re-embed only stale code entities across Git commits."
+              ghLink="https://github.com/KMohnishM/predictive-semantic-cache-invalidation"
+              demoLink="https://predictive-semantic-cache-invalidation.readthedocs.io/en/latest/"
+              demoLabel="Docs"
+            />
+          </Col>
+
           <Col md={4} className="project-card">
             <ProjectCard
               imgPath={awsCloud}
