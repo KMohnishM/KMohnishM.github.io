@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.d2b46343.css",
-    "main.js": "/static/js/main.1cbcb033.js",
+    "main.js": "/static/js/main.50e3b6f8.js",
     "static/js/415.4d6acbeb.chunk.js": "/static/js/415.4d6acbeb.chunk.js",
     "static/js/787.1ed0c42c.chunk.js": "/static/js/787.1ed0c42c.chunk.js",
     "static/media/pydebeziumai.png": "/static/media/pydebeziumai.224c7298093c96122a3d.png",
@@ -12,6 +12,7 @@
     "static/media/learnsql_ai.png": "/static/media/learnsql_ai.6b431585d530e3e1578c.png",
     "static/media/aws_cloud.png": "/static/media/aws_cloud.086662a1ce73131c2a8c.png",
     "static/media/reddit_marketing.png": "/static/media/reddit_marketing.67da1b87c84128a130b0.png",
+    "static/media/predictive_cache.png": "/static/media/predictive_cache.975a9ddaadc4e238002e.png",
     "static/media/logo.png": "/static/media/logo.3c1b9dfc9ee2c3ec8c6e.png",
     "static/media/Homepg.svg": "/static/media/Homepg.75041469660d97fab2bfd96cd9b582b6.svg",
     "static/media/MohnishKodukulla_Resume.pdf": "/static/media/MohnishKodukulla_Resume.edf0126654d1d567719b.pdf",
@@ -21,12 +22,12 @@
     "static/media/pre.svg": "/static/media/pre.4410c5baaa673cc131da.svg",
     "index.html": "/index.html",
     "main.d2b46343.css.map": "/static/css/main.d2b46343.css.map",
-    "main.1cbcb033.js.map": "/static/js/main.1cbcb033.js.map",
+    "main.50e3b6f8.js.map": "/static/js/main.50e3b6f8.js.map",
     "415.4d6acbeb.chunk.js.map": "/static/js/415.4d6acbeb.chunk.js.map",
     "787.1ed0c42c.chunk.js.map": "/static/js/787.1ed0c42c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.d2b46343.css",
-    "static/js/main.1cbcb033.js"
+    "static/js/main.50e3b6f8.js"
   ]
 }
